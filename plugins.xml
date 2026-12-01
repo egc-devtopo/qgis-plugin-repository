@@ -1,0 +1,31 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+    <pyqgis_plugin name="Search by Address" version="1.0" plugin_id="SearchByAdress">
+
+        <description>
+            Search and locate positions from Google Maps links using GPS coordinates.
+        </description>
+
+        <about>
+            QGIS plugin developed by EGC Devtopo to locate GPS positions from Google Maps links.
+        </about>
+
+        <version>1.0</version>
+        <qgis_minimum_version>3.22</qgis_minimum_version>
+
+        <homepage>https://github.com/egc-devtopo/searchbyaddress</homepage>
+
+        <file_name>SearchByAdress.zip</file_name>
+        <author_name>Imane</author_name>
+
+        <download_url>https://raw.githubusercontent.com/egc-devtopo/qgis-plugin-repository/main/plugins/SearchByAdress.zip</download_url>
+
+        <category>Plugins</category>
+        <experimental>False</experimental>
+        <deprecated>False</deprecated>
+
+        <repository>https://github.com/egc-devtopo/searchbyaddress</repository>
+
+    </pyqgis_plugin>
+</plugins>
