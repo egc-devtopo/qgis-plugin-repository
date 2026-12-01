@@ -1,21 +1,16 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
-  <pyqgis_plugin name="Search by Address"
-                 version="1.0"
-                 plugin_id="SearchByAdress">
-
-    <description>Search and locate GPS positions from Google Maps links.</description>
-    <about>QGIS plugin developed by EGC Devtopo.</about>
+  <pyqgis_plugin name="Search by Address" version="1.0">
+    <description>Search GPS positions from Google Maps links.</description>
     <version>1.0</version>
     <qgis_minimum_version>3.22</qgis_minimum_version>
     <qgis_maximum_version>3.99</qgis_maximum_version>
     <homepage>https://github.com/egc-devtopo/searchbyaddress</homepage>
     <file_name>SearchByAdress.zip</file_name>
-    <author_name>Imane</author_name>
+    <author_name>EGC Devtopo</author_name>
     <download_url>https://raw.githubusercontent.com/egc-devtopo/qgis-plugin-repository/main/plugins/SearchByAdress.zip</download_url>
     <experimental>False</experimental>
     <deprecated>False</deprecated>
-
   </pyqgis_plugin>
 </plugins>
