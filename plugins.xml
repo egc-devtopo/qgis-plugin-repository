@@ -13,4 +13,17 @@
         <experimental>False</experimental>
         <deprecated>False</deprecated>
     </pyqgis_plugin>
+    <pyqgis_plugin name="helmert_converter" version="1.0" plugin_id="helmert_converter">
+        <description>Search GPS positions from Google Maps links.</description>
+        <about>QGIS plugin developed by EGC Devtopo to search and locate GPS positions using Google Maps links.</about>
+        <version>1.0</version>
+        <qgis_minimum_version>3.22</qgis_minimum_version>
+        <qgis_maximum_version>3.99</qgis_maximum_version>
+        <homepage>https://github.com/egc-devtopo/helmert_converter</homepage>
+        <file_name>helmert_converter.zip</file_name>
+        <author_name>EGC Devtopo</author_name>
+        <download_url>https://egc-devtopo.github.io/qgis-plugin-repository/plugins/helmert_converter.zip</download_url>
+        <experimental>False</experimental>
+        <deprecated>False</deprecated>
+    </pyqgis_plugin>
 </plugins>
